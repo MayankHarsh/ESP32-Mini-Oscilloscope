@@ -32,19 +32,24 @@ Analog Signal
 
 ---
 Hardware Used
-ESP32 Development Board
-Resistors (100k, 10k)
-0.1uF Capacitor
-Slide Switches
-Breadboard / Perfboard
-Jumper Wires
-USB Cable
+
+-ESP32 Development Board
+-Resistors (100k, 10k)
+-0.1uF Capacitor
+-Slide Switches
+-Breadboard / Perfboard
+-Jumper Wires
+-USB Cable
+
+---
 Software Used
-Arduino IDE
-Python
-pyqtgraph
-pyserial
-numpy
+
+-Arduino IDE
+-Python
+-pyqtgraph
+-pyserial
+-numpy
+
 
 ---
 Working Principle
@@ -57,22 +62,26 @@ A Python application receives the serial data, reconstructs waveform frames, and
 
 ---
 Future Improvements
-Higher sampling rate using I2S + DMA
-Triggering system
-Voltage calibration
-PCB implementation
-FFT spectrum analysis
-Better noise filtering
-Learning Outcomes
+
+-Higher sampling rate using I2S + DMA
+-Triggering system
+-Voltage calibration
+-PCB implementation
+-FFT spectrum analysis
+-Better noise filtering
+-Learning Outcomes
 
 ---
 This project provided practical exposure to:
-Embedded systems
-ADC sampling
-Analog front-end design
-Serial communication
-Real-time visualization
-Python instrumentation interfaces
+
+-Embedded systems
+-ADC sampling
+-Analog front-end design
+-Serial communication
+-Real-time visualization
+-Python instrumentation interfaces
+
 
 Author
+
 Mayank Harsh
