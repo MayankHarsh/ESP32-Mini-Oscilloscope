@@ -33,24 +33,33 @@ Analog Signal
 → UART Serial Communication
 → Python GUI
 → Real-time Waveform Display
+```
 
-Hardware Used
-ESP32 Development Board
-Resistors (100k, 10k)
-0.1uF Capacitor
-Slide Switches
-Breadboard / Perfboard
-Jumper Wires
-USB Cable
+---
 
-Software Used
-Arduino IDE
-Python
-pyqtgraph
-pyserial
-numpy
+## Hardware Used
 
-Working Principle
+- ESP32 Development Board
+- Resistors (100k, 10k)
+- 0.1uF Capacitor
+- Slide Switches
+- Breadboard / Perfboard
+- Jumper Wires
+- USB Cable
+
+---
+
+## Software Used
+
+- Arduino IDE
+- Python
+- pyqtgraph
+- pyserial
+- numpy
+
+---
+
+## Working Principle
 
 The analog front-end conditions the incoming signal using attenuation and AC/DC coupling before feeding it into the ESP32 ADC.
 
@@ -58,22 +67,32 @@ The ESP32 continuously samples the analog voltage and transmits ADC data over UA
 
 A Python application receives the serial data, reconstructs waveform frames, and displays the signal in real time using pyqtgraph.
 
-Future Improvements
-Higher sampling rate using I2S + DMA
-Triggering system
-Voltage calibration
-PCB implementation
-FFT spectrum analysis
-Better noise filtering
-Learning Outcomes
+---
+
+## Future Improvements
+
+- Higher sampling rate using I2S + DMA
+- Triggering system
+- Voltage calibration
+- PCB implementation
+- FFT spectrum analysis
+- Better noise filtering
+
+---
+
+## Learning Outcomes
 
 This project provided practical exposure to:
-Embedded systems
-ADC sampling
-Analog front-end design
-Serial communication
-Real-time visualization
-Python instrumentation interfaces
 
-Author
+- Embedded systems
+- ADC sampling
+- Analog front-end design
+- Serial communication
+- Real-time visualization
+- Python instrumentation interfaces
+
+---
+
+## Author
+
 Mayank Harsh
