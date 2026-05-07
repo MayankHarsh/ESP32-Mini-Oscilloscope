@@ -31,8 +31,10 @@ Analog Signal
 → Real-time Waveform Display
 
 ---
-Hardware Used
 
+## Hardware Used
+
+---
 -ESP32 Development Board
 -Resistors (100k, 10k)
 -0.1uF Capacitor
@@ -42,8 +44,10 @@ Hardware Used
 -USB Cable
 
 ---
-Software Used
 
+## Software Used
+
+---
 -Arduino IDE
 -Python
 -pyqtgraph
@@ -52,7 +56,8 @@ Software Used
 
 
 ---
-Working Principle
+
+## Working Principle
 
 The analog front-end conditions the incoming signal using attenuation and AC/DC coupling before feeding it into the ESP32 ADC.
 
@@ -61,8 +66,10 @@ The ESP32 continuously samples the analog voltage and transmits ADC data over UA
 A Python application receives the serial data, reconstructs waveform frames, and displays the signal in real time using pyqtgraph.
 
 ---
-Future Improvements
 
+## Future Improvements
+
+---
 -Higher sampling rate using I2S + DMA
 -Triggering system
 -Voltage calibration
@@ -72,8 +79,10 @@ Future Improvements
 -Learning Outcomes
 
 ---
-This project provided practical exposure to:
 
+## This project provided practical exposure to:
+
+---
 -Embedded systems
 -ADC sampling
 -Analog front-end design
